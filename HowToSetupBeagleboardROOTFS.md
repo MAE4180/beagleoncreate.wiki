@@ -4,11 +4,11 @@
 * [From Production Copy](#from-production-copy)
 * [Setup WiFi network](#setup-wifi-network)
 * [Setup USB-Serial driver](#setup-usb-serial-driver)
-* [Setup PWM servo driver](#Setup-PWM-servo-driver)
-* [Install USB Video Class driver](#Install-USB-Video-Class-driver)
-* [Create new user](#Create-new-user)
-* [Install ARToolKitPlus library](#Install-ARToolKitPlus-library)
-* [Get code on Beagleboard](#Get-code-on-Beagleboard)
+* [Setup PWM servo driver](#setup-pwm-servo-driver)
+* [Install USB Video Class driver](#install-usb-video-class-driver)
+* [Create new user](#create-new-user)
+* [Install ARToolKitPlus library](#install-artoolkitplus-library)
+* [Get code on Beagleboard](#get-code-on-beagleboard)
 
 
 # Introduction #
