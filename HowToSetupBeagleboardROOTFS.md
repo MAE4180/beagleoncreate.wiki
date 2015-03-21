@@ -1,14 +1,14 @@
 # Table of contents #
-* [Introduction](# Introduction)
-* [Requirements](# Requirements)
-* [From Production Copy](# From Production Copy)
-* [Setup WiFi network](# Setup WiFi network)
-* [Setup USB-Serial driver](# Setup USB-Serial driver)
-* [Setup PWM servo driver](# Setup PWM servo driver)
-* [Install USB Video Class driver](# Install USB Video Class driver)
-* [Create new user](# Create new user)
-* [Install ARToolKitPlus library](# Install ARToolKitPlus library)
-* [Get code on Beagleboard](# Get code on Beagleboard)
+* [Introduction](#Introduction)
+* [Requirements](#Requirements)
+* [From Production Copy](#From-Production-Copy)
+* [Setup WiFi network](#Setup-WiFi-network)
+* [Setup USB-Serial driver](#Setup-USB-Serial-driver)
+* [Setup PWM servo driver](#Setup-PWM-servo-driver)
+* [Install USB Video Class driver](#Install-USB-Video-Class-driver)
+* [Create new user](#Create-new-user)
+* [Install ARToolKitPlus library](#Install-ARToolKitPlus-library)
+* [Get code on Beagleboard](#Get-code-on-Beagleboard)
 
 
 # Introduction #
