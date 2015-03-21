@@ -51,7 +51,7 @@ Password: (no password)
 To prepare for the WiFi adapter driver, copy [8192cu.ko](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/8192cu.ko) and [rt3572sta.ko](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/rt3572sta.ko)  and [RT2870STA.dat](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/RT2870STA.dat) under microSD card's rootfs in  `/lib/modules/2.6.32/kernel/drivers/net/wireless/8192cu.ko` and `/lib/modules/2.6.32/kernel/drivers/net/wireless/rt3572sta.ko` and `/etc/Wireless/RT2870STA/RT2870STA.dat`.
 You have two options:
 
-1. By giving static IP address to Beagleboard and use [WinSCP](http://winscp.net/eng/download.php) to copy it through Ethernet/wired connection:
+Option 1. By giving static IP address to Beagleboard and use [WinSCP](http://winscp.net/eng/download.php) to copy it through Ethernet/wired connection:
 
 > Connect an Ethernet cable between the Beagleboard and a router. Edit `/etc/network/interfaces` :
 ```
@@ -81,7 +81,7 @@ reboot
 ```
 > Use [WinSCP](http://winscp.net/eng/download.php) to copy it through Ethernet/wired connection.
 
-2. OR by mounting microSD card on your Linux machine and:
+Option 2. OR by mounting microSD card on your Linux machine and:
 
 > To copy, run:
 ```
