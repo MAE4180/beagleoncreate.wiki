@@ -1,5 +1,6 @@
 # Table of contents #
-
+*[Hardware](#hardware)
+*[Software](#software)
 
 # Hardware #
 ## Components ##
@@ -9,18 +10,18 @@
   * Three [PING))) Ultrasonic Distance Sensor](http://www.parallax.com/tabid/768/ProductID/92/Default.aspx)
   * [WiFi Adapter](http://www.newegg.com/Product/Product.aspx?Item=N82E16833315091)
   * [iRobot USB Cable](http://store.irobot.com/product/index.jsp?productId=2818673)
-  * [GPIO Power Addon board](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/GpioPowerAddon.pdf) _[gerber](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/gerber/gerber.zip)_
+  * [GPIO Power Addon board](https://rawgithub.com/wiki/MAE4180/beagleoncreate/GpioPowerAddon/GpioPowerAddon.pdf) _[gerber](https://rawgithub.com/wiki/MAE4180/beagleoncreate/GpioPowerAddon/gerber/gerber.zip)_
 
 ## High-Level Block diagram ##
-![http://beagleoncreate.googlecode.com/svn/doc/images/hardwaretoplevel.png](http://beagleoncreate.googlecode.com/svn/doc/images/hardwaretoplevel.png)
+![https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/images/hardwaretoplevel.png](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/images/hardwaretoplevel.png)
 
 ## Power ##
-The [iRobot Create's Cargo Bay Connector](http://www.irobot.com/filelibrary/pdfs/hrd/create/Create%20Open%20Interface_v2.pdf) provide battery ground and voltage in order to power additional sensors and peripherals. We utilized the Create's battery voltage (~16V) to power the [BeagleBoard-xM](http://beagleboard.org/) (5V). The [GPIO Power Addon board](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/GpioPowerAddon.pdf) has voltage converter to convert 16V power down to both 5V and 12V. In this case, we grab pin 10 (Switched Vpwr) and pin 21 (GND) from the Create Cargo Bay Connector and feed it into [GPIO Power Addon board](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/GpioPowerAddon.pdf) to produce 5V power for the [BeagleBoard-xM](http://beagleboard.org/).
+The [iRobot Create's Cargo Bay Connector](http://www.irobot.com/filelibrary/pdfs/hrd/create/Create%20Open%20Interface_v2.pdf) provide battery ground and voltage in order to power additional sensors and peripherals. We utilized the Create's battery voltage (~16V) to power the [BeagleBoard-xM](http://beagleboard.org/) (5V). The [GPIO Power Addon board](https://rawgithub.com/wiki/MAE4180/beagleoncreate/GpioPowerAddon/GpioPowerAddon.pdf) has voltage converter to convert 16V power down to both 5V and 12V. In this case, we grab pin 10 (Switched Vpwr) and pin 21 (GND) from the Create Cargo Bay Connector and feed it into [GPIO Power Addon board](https://rawgithub.com/wiki/MAE4180/beagleoncreate/GpioPowerAddon/GpioPowerAddon.pdf) to produce 5V power for the [BeagleBoard-xM](http://beagleboard.org/).
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/powerblockdiagram.png](http://beagleoncreate.googlecode.com/svn/doc/images/powerblockdiagram.png)
+![https://rawgithub.com/wiki/MAE4180/beagleoncreate/images/powerblockdiagram.png](https://rawgithub.com/wiki/MAE4180/beagleoncreate/images/powerblockdiagram.png)
 
 ## Sensors ##
-The USB webcam can be plugged into the [BeagleBoard-xM](http://beagleboard.org/)'s USB port and doesn't require extra power source. The three [PING))) Ultrasonic Distance Sensors](http://www.parallax.com/tabid/768/ProductID/92/Default.aspx) however requires 5V signals in order to perform the measurement, the details can be found [here](http://www.parallax.com/Portals/0/Downloads/docs/prod/acc/28015-PING-v1.6.pdf). Therefore, we utilized the the GPIO pins from the expansion connectors on the [BeagleBoard-xM](http://beagleboard.org/) through a voltage level translator IC [TXB0108](http://www.ti.com/lit/ds/symlink/txb0108.pdf) from TI, since the GPIO pin voltage level from the [BeagleBoard-xM](http://beagleboard.org/) is 1.8V and the sonar requires 5V signals. To see the detail connections regarding the voltage level shifter, see the schematic for [GpioPowerAddon](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/GpioPowerAddon.pdf).
+The USB webcam can be plugged into the [BeagleBoard-xM](http://beagleboard.org/)'s USB port and doesn't require extra power source. The three [PING))) Ultrasonic Distance Sensors](http://www.parallax.com/tabid/768/ProductID/92/Default.aspx) however requires 5V signals in order to perform the measurement, the details can be found [here](http://www.parallax.com/Portals/0/Downloads/docs/prod/acc/28015-PING-v1.6.pdf). Therefore, we utilized the the GPIO pins from the expansion connectors on the [BeagleBoard-xM](http://beagleboard.org/) through a voltage level translator IC [TXB0108](http://www.ti.com/lit/ds/symlink/txb0108.pdf) from TI, since the GPIO pin voltage level from the [BeagleBoard-xM](http://beagleboard.org/) is 1.8V and the sonar requires 5V signals. To see the detail connections regarding the voltage level shifter, see the schematic for [GpioPowerAddon](https://rawgithub.com/wiki/MAE4180/beagleoncreate/GpioPowerAddon/GpioPowerAddon.pdf).
 # Software #
 ## Components ##
   * Create
