@@ -263,11 +263,11 @@ sudo make install DESTDIR=/
 ```
 
 # Get code on Beagleboard #
-The [beagleoncreate](http://code.google.com/p/beagleoncreate/source/checkout) code is hosted on the googlecode svn repository, run:
+The [beagleoncreate](https://github.com/MAE4180/beagleoncreate) code is hosted on the git, run:
 ```
-sudo opkg install subversion
+sudo opkg install git
 cd ~
-svn checkout https://beagleoncreate.googlecode.com/svn/trunk/ beagleoncreate --username yangchuck@gmail.com
+git clone https://github.com/MAE4180/beagleoncreate.git
 
 ...
 
