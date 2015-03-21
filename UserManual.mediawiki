@@ -4,21 +4,21 @@ Beagle on Create is a project that utilizes Beagleboard with a robotic developme
 
 == Before you start ==
 An operational Beagle on Create setup includes following items:
-* [iRobot Create](http://store.irobot.com/shop/index.jsp?categoryId=3311368)
-* [BeagleBoard-xM](http://beagleboard.org/)
-* [Microsoft LifeCam VX-700 USB Webcam](http://www.amazon.com/Microsoft-LifeCam-VX-700/dp/B002JXKGFA)
-* Three [PING))) Ultrasonic Distance Sensor](http://www.parallax.com/tabid/768/ProductID/92/Default.aspx)
-* [WiFi Adapter](http://www.newegg.com/Product/Product.aspx?Item=N82E16833315091)
-* [iRobot USB Cable](http://store.irobot.com/product/index.jsp?productId=2818673)
-* [GPIO Power Addon board](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/GpioPowerAddon.pdf) _[gerber](http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/gerber/gerber.zip)_
+* [http://store.irobot.com/shop/index.jsp?categoryId=3311368 iRobot Create]
+* [http://beagleboard.org/ BeagleBoard-xM]
+* [http://www.amazon.com/Microsoft-LifeCam-VX-700/dp/B002JXKGFA Microsoft LifeCam VX-700 USB Webcam]
+* Three [http://www.parallax.com/tabid/768/ProductID/92/Default.aspx PING))) Ultrasonic Distance Sensor]
+* [http://www.newegg.com/Product/Product.aspx?Item=N82E16833315091 WiFi Adapter]
+* [http://store.irobot.com/product/index.jsp?productId=2818673 iRobot USB Cable]
+* [http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/GpioPowerAddon.pdf GPIO Power Addon board] [http://beagleoncreate.googlecode.com/svn/GpioPowerAddon/gerber/gerber.zip gerber]
 
 Please double check that the items listed above is present and is properly connected as shown in the pictures below.
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/setupfrontNew.jpg](http://beagleoncreate.googlecode.com/svn/doc/images/setupfrontNew.jpg)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/setupfrontNew.jpg]]
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/setupbackNew.jpg](http://beagleoncreate.googlecode.com/svn/doc/images/setupbackNew.jpg)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/setupbackNew.jpg]]
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/setupcloseupNew.jpg](http://beagleoncreate.googlecode.com/svn/doc/images/setupcloseupNew.jpg)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/setupcloseupNew.jpg]]
 
 == Ready for action ==
 
@@ -26,9 +26,9 @@ Press the power button on the iRobot Create to turn on the system. Since the Bea
 
 === Connect through SSH ===
 
-To be able to gain access to the Beagleboard, you first need to have SSH client such as [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to allow you SSH into the Beagleboard. In addition, you have to know the IP address that is associated with the Beagleboard you wanted to connect to. I will use "192.168.1.141" in this guide. Run the PuTTY and configure the settings as shown in the picture below. Optionally, you can save the session configurations for easier access later by clicking at save button.
+To be able to gain access to the Beagleboard, you first need to have SSH client such as [http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html PuTTY] to allow you SSH into the Beagleboard. In addition, you have to know the IP address that is associated with the Beagleboard you wanted to connect to. I will use "192.168.1.141" in this guide. Run the PuTTY and configure the settings as shown in the picture below. Optionally, you can save the session configurations for easier access later by clicking at save button.
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/puttysettings.png](http://beagleoncreate.googlecode.com/svn/doc/images/puttysettings.png)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/puttysettings.png]]
 
 Click "Open" to initiate the connection to the Beagleboard. A console will pop up to ask for username and password. Type in:
 ```
@@ -46,7 +46,7 @@ sudo ./main
 
 Once the program started running, the PuTTY session window should look like the picture shown below.
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/sshlogin.png](http://beagleoncreate.googlecode.com/svn/doc/images/sshlogin.png)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/sshlogin.png]]
 
 Now you are ready to control the Beagleboard and Create using MATLAB. So **minimize** the PuTTY console, open up MATLAB program and start running your code.
 
@@ -57,9 +57,7 @@ ports = CreateBeagleInit('192.168.1.141');
 
 The SSH session console should look like following picture now:
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/createbeagleinit.png](http://beagleoncreate.googlecode.com/svn/doc/images/createbeagleinit.png)
-
-
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/createbeagleinit.png]]
 
 === Calibration ===
 The calibration of the sensors is needed because each sonar and camera mounted position is different on every iRobot Create setup. Therefore, it is recommended to run the calibration process once before every experiment/lab.
@@ -73,7 +71,7 @@ CalibGUI(ports);
 
 The calibration GUI provides you a grayscale version of the video stream from the webcam on the Create as well as both ARtag pose measurement and 3 sonar distance measurements as shown in the picture below.
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/calibguiNew.png](http://beagleoncreate.googlecode.com/svn/doc/images/calibguiNew.png)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/calibguiNew.png]]
 
 ==== Calibrate sonars ====
 # Click on the '''Calibrate Left/Front/Right Sonar''' button to start the calibration process for of the corresponding sonar. The calibration GUI will then ask you to have the robot with the corresponding sonar facing the wall at 4 known distances.
@@ -96,7 +94,7 @@ When you are done with the program, you can properly close the port and quit the
 BeagleShutdown(ports);
 ```
 
-![http://beagleoncreate.googlecode.com/svn/doc/images/beagleshutdown.png](http://beagleoncreate.googlecode.com/svn/doc/images/beagleshutdown.png)
+[[https://rawgithub.com/wiki/MAE4180/beagleoncreate/pics/beagleshutdown.png]]
 
 '''This concludes the Beagle on Create User Manual.'''
 
@@ -116,14 +114,14 @@ BeagleShutdown(ports);
 
 * '''<tt>binding: Address already in use</tt>'''
 :: If you tried to run <tt>sudo ./main</tt> and you get a message of:
-```
-Listener Thread: 0.
-binding: Address already in use
-```
+
+::<pre>
+Listener Thread: 0.   binding: Address already in use </pre>
+
 :: run:
-```
+::<pre>
 touch main
-```
+</pre>
 :: then run <tt>sudo ./main</tt> again.
 
 * '''Host unreachable: connect.'''
