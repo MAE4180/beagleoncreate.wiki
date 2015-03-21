@@ -7,4 +7,4 @@ Instruction on full setup of Beagleboard rootfs to work with beagleoncreate:
   * [HowToSetupBeagleboardROOTFS](https://github.com/MAE4180/beagleoncreate/wiki/HowToSetupBeagleboardROOTFS)
 
 The Doxygen documentation link:
-  * [beagleoncreate Software Documentation](http://beagleoncreate.googlecode.com/svn/doc/html/index.html)
+  * [beagleoncreate Software Documentation](http://beagleoncreate.readthedocs.org/en/latest/)
