@@ -38,10 +38,11 @@ Password: (no password)
 ```
 
 # Setup WiFi network #
-To prepare for the WiFi adapter driver, copy [8192cu.ko](http://beagleoncreate.googlecode.com/svn/doc/8192cu.ko) and [rt3572sta.ko](http://beagleoncreate.googlecode.com/svn/doc/rt3572sta.ko)  and [RT2870STA.dat](http://beagleoncreate.googlecode.com/svn/doc/RT2870STA.dat) under microSD card's rootfs in  `/lib/modules/2.6.32/kernel/drivers/net/wireless/8192cu.ko` and `/lib/modules/2.6.32/kernel/drivers/net/wireless/rt3572sta.ko` and `/etc/Wireless/RT2870STA/RT2870STA.dat`.
+To prepare for the WiFi adapter driver, copy [8192cu.ko](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/8192cu.ko) and [rt3572sta.ko](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/rt3572sta.ko)  and [RT2870STA.dat](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/RT2870STA.dat) under microSD card's rootfs in  `/lib/modules/2.6.32/kernel/drivers/net/wireless/8192cu.ko` and `/lib/modules/2.6.32/kernel/drivers/net/wireless/rt3572sta.ko` and `/etc/Wireless/RT2870STA/RT2870STA.dat`.
 You have two options:
 
 1. By giving static IP address to Beagleboard and use [WinSCP](http://winscp.net/eng/download.php) to copy it through Ethernet/wired connection:
+
 > Connect an Ethernet cable between the Beagleboard and a router. Edit `/etc/network/interfaces` :
 ```
 vi /etc/network/interfaces
@@ -66,12 +67,12 @@ nameserver 192.168.1.1
 > Then reboot:
 ```
 reboot
-
 ...
 ```
 > Use [WinSCP](http://winscp.net/eng/download.php) to copy it through Ethernet/wired connection.
 
 2. OR by mounting microSD card on your Linux machine and:
+
 > To copy, run:
 ```
 cp 8192cu.ko /___path/to/microSD/mounting/point___/lib/modules/2.6.32/kernel/drivers/net/wireless/
@@ -88,10 +89,9 @@ echo 8192cu >> /etc/modutils/8192cu
 echo rt3572sta >> /etc/modutils/rt3572sta
 update-modules
 reboot
-
 ...
-
 ```
+
 After the Beagleboard has rebooted, execute:
 ```
 lsmod
@@ -155,9 +155,7 @@ Comment out all other network by adding "#" in front of them.
 
 ```
 reboot
-
 ...
-
 ifconfig
 ```
 Reboot and see if the desired network is connected with the ip address provided.
@@ -172,22 +170,20 @@ Install Vim:
 ```
 opkg install vim vim-syntax
 ```
-Copy the [.vimrc](http://beagleoncreate.googlecode.com/svn/doc/.vimrc) under `~/`
+Copy the [.vimrc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/.vimrc) under `~/`
 
 # Setup USB-Serial driver #
 Execute following lines:
 ```
 opkg install kernel-module-ftdi-sio
 reboot
-
 ...
-
 lsmod
 ```
 Make sure both `ftdi_sio` and `usbserial` are listed.
 
 # Setup PWM servo driver #
-Copy the [servodrive\_1.0-r100.6\_beagleboard.ipk](http://beagleoncreate.googlecode.com/svn/doc/servodrive_1.0-r100.6_beagleboard.ipk) under `~/`
+Copy the [servodrive\_1.0-r100.6\_beagleboard.ipk](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/servodrive_1.0-r100.6_beagleboard.ipk) under `~/`
 ```
 cd ~
 opkg install servodrive_1.0-r100.6_beagleboard.ipk
@@ -198,9 +194,7 @@ To auto load `servodrive` module on startup:
 echo servodrive >> /etc/modutils/servodrive
 update-modules
 reboot
-
 ...
-
 lsmod
 ```
 Make sure `servodrive` is listed
@@ -214,9 +208,7 @@ opkg install kernel-module-uvcvideo
 echo uvcvideo >> /etc/modutils/uvcvideo
 update-modules
 reboot
-
 ...
-
 lsmod
 ```
 Make sure `uvcvideo` is listed
@@ -242,9 +234,9 @@ root	ALL=(ALL)	ALL
 beagle	ALL=(ALL)	ALL
 ```
 
-Copy the [.bashrc](http://beagleoncreate.googlecode.com/svn/doc/.bashrc) under `/home/beagle/`
+Copy the [.bashrc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/.bashrc) under `/home/beagle/`
 
-Copy the [.vimrc](http://beagleoncreate.googlecode.com/svn/doc/.vimrc) under `/home/beagle/`
+Copy the [.vimrc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/.vimrc) under `/home/beagle/`
 
 **You should log in `beagle` from now on**
 
@@ -289,16 +281,16 @@ make
 ```
 
 Copy these if needed:
-  * [artoolkitplus.pc](http://beagleoncreate.googlecode.com/svn/doc/artoolkitplus.pc)
-  * [opencv.pc](http://beagleoncreate.googlecode.com/svn/doc/opencv.pc)
-  * [gstreamer-0.10.pc](http://beagleoncreate.googlecode.com/svn/doc/gstreamer-0.10.pc)
-  * [gstreamer-app-0.10.pc](http://beagleoncreate.googlecode.com/svn/doc/gstreamer-app-0.10.pc)
-  * [glib-2.0.pc](http://beagleoncreate.googlecode.com/svn/doc/glib-2.0.pc)
-  * [gobject-2.0.pc](http://beagleoncreate.googlecode.com/svn/doc/gobject-2.0.pc)
-  * [gthread-2.0.pc](http://beagleoncreate.googlecode.com/svn/doc/gthread-2.0.pc)
-  * [gmodule-no-export-2.0.pc](http://beagleoncreate.googlecode.com/svn/doc/gmodule-no-export-2.0.pc)
-  * [libxml-2.0.pc](http://beagleoncreate.googlecode.com/svn/doc/libxml-2.0.pc)
-  * [gstreamer-base-0.10.pc](http://beagleoncreate.googlecode.com/svn/doc/gstreamer-base-0.10.pc)
+  * [artoolkitplus.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/artoolkitplus.pc)
+  * [opencv.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/opencv.pc)
+  * [gstreamer-0.10.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/gstreamer-0.10.pc)
+  * [gstreamer-app-0.10.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/gstreamer-app-0.10.pc)
+  * [glib-2.0.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/glib-2.0.pc)
+  * [gobject-2.0.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/gobject-2.0.pc)
+  * [gthread-2.0.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreatedoc/gthread-2.0.pc)
+  * [gmodule-no-export-2.0.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/gmodule-no-export-2.0.pc)
+  * [libxml-2.0.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/libxml-2.0.pc)
+  * [gstreamer-base-0.10.pc](https://rawgithub.com/wiki/MAE4180/beagleoncreate/doc/gstreamer-base-0.10.pc)
 
 into `/usr/lib/pkgconfig`:
 ```
